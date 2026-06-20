@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Feedback Form</h1>
+
+        <form id="feedback-form">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    data-tooltip="Enter your full name"
+                >
+                <small class="validation-message"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    data-tooltip="Enter a valid email address"
+                >
+                <small class="validation-message"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="comments">Comments</label>
+                <textarea
+                    id="comments"
+                    rows="5"
+                    data-tooltip="Share your feedback here"
+                ></textarea>
+
+                <div id="char-count">Characters: 0</div>
+                <small class="validation-message"></small>
+            </div>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+
+        <div id="tooltip"></div>
+
+        <h2>Submitted Feedback</h2>
+        <div id="feedback-display"></div>
+    </div>
+
+    <script src="cp_1.js"></script>
+</body>
+</html>
